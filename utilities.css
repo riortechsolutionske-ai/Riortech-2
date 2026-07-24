@@ -1,0 +1,22 @@
+/*
+ * Utilities — small, single-purpose helper classes reused across components.
+ */
+
+.mono{font-family:var(--font-m)}
+
+.bg-soft{background:var(--bg-soft)}
+
+.bg-dark{background:linear-gradient(160deg,#071A38,#0A2C5C 60%,#023E9E);color:#fff}
+
+.bg-dark h2,.bg-dark h1,.bg-dark h3{color:#fff}
+
+.bg-dark .lede{color:#B8D0F2}
+
+/* ---------- Cards / Grids ---------- */
+.grid{display:grid;gap:26px}
+
+.grid-3{grid-template-columns:repeat(3,1fr)}
+
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.grid-2{grid-template-columns:repeat(2,1fr)}

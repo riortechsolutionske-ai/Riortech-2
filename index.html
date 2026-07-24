@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Riortech Solutions | Website Design & Web Development Kenya</title>
+<meta name="description" content="Riortech Solutions is a professional website developer in Kenya offering expert website design & web development services, business websites, branding, POS systems and AI automation. Let's Grow.">
+<meta name="keywords" content="Riortech Solutions, Riortech, Website Design Kenya, Web Development Kenya, Website Developer Kenya, Web Design Services, Professional Website Design, Business Website Kenya, POS system Kenya, digital marketing Nairobi, branding agency Kenya">
+<meta name="author" content="Riortech Solutions">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://riortechsolutionske-ai.github.io/Riortech-/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Riortech Solutions | Website Design & Web Development Kenya">
+<meta property="og:description" content="Professional website design services & web development in Kenya. Business websites, branding, POS systems & AI automation from Riortech Solutions.">
+<meta property="og:url" content="https://riortechsolutionske-ai.github.io/Riortech-/">
+<meta property="og:site_name" content="Riortech Solutions">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Riortech Solutions | Website Design & Web Development Kenya">
+<meta name="twitter:description" content="Professional website design services & web development in Kenya. Business websites, branding, POS systems & AI automation from Riortech Solutions.">
+
+<link rel="icon" type="image/webp" href="assets/favicon.webp">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0058D6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Riortech">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Riortech Solutions",
+  "alternateName": "Riortech",
+  "image": "",
+  "description": "Professional website developer in Kenya offering website design services, web development, business websites, branding, POS systems and AI automation.",
+  "keywords": "Website Design Kenya, Web Development Kenya, Website Developer Kenya, Web Design Services, Professional Website Design, Business Website Kenya",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KE",
+    "addressLocality": "Nairobi"
+  },
+  "telephone": "+254745833432",
+  "priceRange": "KSh 9,000 - KSh 26,000",
+  "url": "https://riortechsolutionske-ai.github.io/Riortech-/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+<!-- Stylesheets loaded in cascade order: tokens/reset first, then structure,
+     then reusable components, utility helpers, motion, and finally
+     responsive breakpoint overrides. -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/utilities.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <div class="splash-mark">
+    <img class="splash-logo" src="assets/logo-splash.webp" alt="Riortech Solutions">
+    <div class="splash-word">Riortech<span class="mono" style="color:var(--accent);font-weight:500;font-size:14px;display:block;text-align:center;margin-top:2px;letter-spacing:.08em">LET'S GROW</span></div>
+    <div class="splash-bar"></div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div id="toastBox"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand" onclick="goPage('home')">
+      <img src="assets/logo.webp" alt="Riortech logo">
+      <span>Riortech.<span class="tag">LET'S GROW</span></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-page="home" onclick="goPage('home')">Home</a>
+      <a href="#services" data-page="services" onclick="goPage('services')">Services</a>
+      <a href="#portfolio" data-page="portfolio" onclick="goPage('portfolio')">Portfolio</a>
+      <a href="#pricing" data-page="pricing" onclick="goPage('pricing')">Pricing</a>
+      <a href="#about" data-page="about" onclick="goPage('about')">About</a>
+      <a href="#contact" data-page="contact" onclick="goPage('contact')">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Open cart" onclick="toggleCart(true)">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount" style="display:none">0</span>
+      </button>
+      <a class="btn btn-primary" href="#pricing" onclick="goPage('pricing')">Get Started</a>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMobileMenu(true)"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <a href="#home" onclick="goPage('home');toggleMobileMenu(false)">Home</a>
+  <a href="#services" onclick="goPage('services');toggleMobileMenu(false)">Services</a>
+  <a href="#portfolio" onclick="goPage('portfolio');toggleMobileMenu(false)">Portfolio</a>
+  <a href="#pricing" onclick="goPage('pricing');toggleMobileMenu(false)">Pricing</a>
+  <a href="#about" onclick="goPage('about');toggleMobileMenu(false)">About</a>
+  <a href="#contact" onclick="goPage('contact');toggleMobileMenu(false)">Contact</a>
+  <a class="btn btn-primary btn-block" href="#pricing" onclick="goPage('pricing');toggleMobileMenu(false)">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+  <button class="hamburger" style="position:absolute;top:16px;right:24px" onclick="toggleMobileMenu(false)"><i class="fa-solid fa-xmark"></i></button>
+</div>
+
+<!-- CART -->
+<div id="cartOverlay" onclick="toggleCart(false)"></div>
+<aside id="cartDrawer">
+  <div class="cart-head">
+    <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+    <button class="icon-btn" onclick="toggleCart(false)"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cartItemsBox"></div>
+  <div class="cart-foot" id="cartFoot">
+    <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal" class="mono">KSh 0</span></div>
+    <div class="cart-row total"><span>Estimated Total</span><span id="cartTotal" class="mono">KSh 0</span></div>
+    <button class="btn btn-whatsapp btn-block" onclick="openCheckoutModal()"><i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp</button>
+    <button class="btn btn-outline btn-block" style="margin-top:10px" onclick="toggleCart(false)">Continue Shopping</button>
+    <button class="btn btn-block" style="margin-top:10px;color:#D64545;font-size:13px" onclick="clearCart()">Clear Cart</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div id="checkoutOverlay" style="position:fixed;inset:0;background:rgba(6,20,45,.55);z-index:1050;display:none;align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeCheckoutModal()">
+  <div style="background:#fff;border-radius:24px;max-width:460px;width:100%;padding:32px;max-height:90vh;overflow-y:auto">
+    <h3 style="margin-bottom:6px">Almost done <i class="fa-brands fa-whatsapp" style="color:#25D366"></i></h3>
+    <p style="color:var(--ink-2);font-size:14px;margin-bottom:20px">Add your details and we'll open WhatsApp with your order pre-filled.</p>
+    <div class="form-field"><label>Your Name *</label><input id="chkName" type="text" placeholder="e.g. Jane Wanjiru"></div>
+    <div class="form-field"><label>Business Name</label><input id="chkBiz" type="text" placeholder="e.g. Wanjiru Traders"></div>
+    <div class="form-field"><label>Phone Number *</label><input id="chkPhone" type="tel" placeholder="07XX XXX XXX"></div>
+    <div class="form-field"><label>Additional Requirements</label><textarea id="chkNotes" placeholder="Tell us anything else about your project..."></textarea></div>
+    <button class="btn btn-whatsapp btn-block" onclick="sendWhatsAppOrder()"><i class="fa-brands fa-whatsapp"></i> Send Order on WhatsApp</button>
+    <button class="btn btn-outline btn-block" style="margin-top:10px" onclick="closeCheckoutModal()">Cancel</button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button class="lb-close" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></button>
+  <div class="lb-content" id="lbContent"></div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/254745833432?text=Hello%20Riortech%20Solutions%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<main id="pageRoot">
+<!-- ============ HOME PAGE ============ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-blob"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Digital Growth Partner · Nairobi, Kenya</div>
+        <h1 class="h1">Websites, brands &amp; systems that help Kenyan businesses <span style="color:var(--brand)">grow.</span></h1>
+        <p class="lede">Riortech Solutions designs premium websites, builds POS &amp; inventory systems, automates WhatsApp orders and runs digital marketing that turns local businesses into market leaders — all under one roof.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#pricing" onclick="goPage('pricing')"><i class="fa-solid fa-rocket"></i> Start a Project</a>
+          <a class="btn btn-outline" href="#portfolio" onclick="goPage('portfolio')"><i class="fa-solid fa-images"></i> View Our Work</a>
+        </div>
+        <div class="hero-trust">
+          <span><i class="fa-solid fa-star"></i> 4.9/5 client rating</span>
+          <span><i class="fa-solid fa-bolt"></i> Sub-2s load times</span>
+          <span><i class="fa-solid fa-shield-halved"></i> 120+ projects delivered</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card c1"><i class="fa-solid fa-arrow-trend-up"></i> +180% avg. traffic growth</div>
+        <div class="hero-card c2"><i class="fa-brands fa-whatsapp"></i> WhatsApp orders automated</div>
+        <div class="hero-card c3"><i class="fa-solid fa-cart-shopping"></i> POS &amp; Inventory synced</div>
+        <div class="hero-orb"><div class="orb-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>NAIROBI TRADERS CO.</span><span>SAVANNA FOODS</span><span>EDULINK SCHOOLS</span><span>KILIMANI RETAIL</span><span>ZUKA FASHION</span><span>PESAPAY</span><span>MOMBASA LOGISTICS</span>
+      <span>NAIROBI TRADERS CO.</span><span>SAVANNA FOODS</span><span>EDULINK SCHOOLS</span><span>KILIMANI RETAIL</span><span>ZUKA FASHION</span><span>PESAPAY</span><span>MOMBASA LOGISTICS</span>
+    </div>
+  </div>
+
+  <!-- FEATURED SERVICES -->
+  <section>
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">What We Do</div>
+        <h2 class="h2">One partner for everything digital</h2>
+        <p class="lede">From your first landing page to a full inventory system — we build it, launch it and help it grow.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Website Design &amp; Development</h3>
+          <p>Fast, elegant, conversion-focused websites built to represent your brand at its best.</p>
+          <a class="card-link" href="#services" onclick="goPage('services')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="80">
+          <div class="card-icon"><i class="fa-solid fa-cash-register"></i></div>
+          <h3>POS &amp; Inventory Systems</h3>
+          <p>Track sales and stock in real time across single or multi-branch retail operations.</p>
+          <a class="card-link" href="#services" onclick="goPage('services')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="160">
+          <div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div>
+          <h3>Digital Marketing &amp; SEO</h3>
+          <p>Get found on Google and social media with campaigns built around real business goals.</p>
+          <a class="card-link" href="#services" onclick="goPage('services')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="240">
+          <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <h3>WhatsApp Business Automation</h3>
+          <p>Auto-replies, order forms and catalogs that turn WhatsApp into a full sales channel.</p>
+          <a class="card-link" href="#services" onclick="goPage('services')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US - BENTO -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <div class="eyebrow">Why Riortech</div>
+        <h2 class="h2">Built for businesses that want to grow, not just look good online</h2>
+      </div>
+      <div class="bento" data-aos="fade-up">
+        <div class="bento-item b1">
+          <i class="fa-solid fa-gauge-high" style="font-size:30px;margin-bottom:14px"></i>
+          <h4>Performance-first builds</h4>
+          <p>Every site is optimized to load in under 2 seconds, on any connection.</p>
+        </div>
+        <div class="bento-item b2 light">
+          <i class="fa-solid fa-layer-group" style="font-size:24px;margin-bottom:12px;color:var(--brand)"></i>
+          <h4>End-to-end systems</h4>
+          <p>Website, POS, inventory and marketing that talk to each other.</p>
+        </div>
+        <div class="bento-item b3">
+          <i class="fa-solid fa-headset" style="font-size:22px;margin-bottom:10px"></i>
+          <h4>Local support</h4>
+          <p>A Nairobi-based team on call via WhatsApp.</p>
+        </div>
+        <div class="bento-item b4 light">
+          <i class="fa-solid fa-shield-halved" style="font-size:22px;margin-bottom:10px;color:var(--brand)"></i>
+          <h4>Secure by design</h4>
+          <p>Modern security practices baked into every build.</p>
+        </div>
+        <div class="bento-item b5">
+          <i class="fa-solid fa-robot" style="font-size:24px;margin-bottom:12px"></i>
+          <h4>AI-powered automation</h4>
+          <p>Smart tools that save you hours every single week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="bg-dark">
+    <div class="container">
+      <div class="stats-strip">
+        <div class="stat" data-aos="fade-up"><div class="num mono" data-count="120">0</div><div class="label">Projects Delivered</div></div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="80"><div class="num mono" data-count="98">0</div><div class="label">Happy Clients (%)</div></div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="160"><div class="num mono" data-count="45">0</div><div class="label">Businesses Automated</div></div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="240"><div class="num mono" data-count="6">0</div><div class="label">Years of Experience</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section>
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">Selected Work</div>
+        <h2 class="h2">Projects our clients are proud of</h2>
+      </div>
+      <div class="grid grid-3" id="homeProjectsGrid"></div>
+      <div style="text-align:center;margin-top:40px">
+        <a class="btn btn-outline" href="#portfolio" onclick="goPage('portfolio')">View Full Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">Client Voices</div>
+        <h2 class="h2">Trusted by growing businesses across Kenya</h2>
+      </div>
+      <div class="testi-track" id="testiTrack"></div>
+      <div class="testi-nav">
+        <button onclick="scrollTesti(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+        <button onclick="scrollTesti(1)"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container" style="max-width:800px">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">Common Questions</div>
+        <h2 class="h2">Frequently asked questions</h2>
+      </div>
+      <div id="homeFaq"></div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="newsletter" data-aos="fade-up">
+        <div>
+          <h3 style="font-size:24px;margin-bottom:8px">Get growth tips in your inbox</h3>
+          <p style="opacity:.85;font-size:14.5px">Monthly insights on websites, marketing and running a smarter business.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="return subscribeNewsletter(event)">
+          <input type="email" required placeholder="you@business.com" id="newsletterEmail">
+          <button class="btn btn-ghost" style="background:#fff" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+  <section class="section-tight">
+    <div class="container">
+      <div style="background:linear-gradient(135deg,var(--accent-2),var(--brand-light));border-radius:var(--r-xl);padding:60px;text-align:center;color:#fff" data-aos="zoom-in">
+        <h2 class="h2" style="color:#fff">Ready to grow your business online?</h2>
+        <p class="lede" style="color:#EAF4FF;max-width:560px;margin:14px auto 26px">Tell us about your business and we'll recommend the right package — no obligation.</p>
+        <div class="hero-ctas" style="justify-content:center">
+          <a class="btn" style="background:#fff;color:var(--brand)" href="#contact" onclick="goPage('contact')"><i class="fa-solid fa-paper-plane"></i> Talk to Us</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/254745833432" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<!-- ============ SERVICES PAGE ============ -->
+<div class="page" id="page-services">
+  <section style="padding-top:150px">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up" style="max-width:720px">
+        <div class="eyebrow" style="justify-content:center;display:flex">Our Services</div>
+        <h2 class="h2">Everything your business needs to compete online</h2>
+        <p class="lede">Pick a service, add it to your cart, and check out instantly on WhatsApp — no forms, no waiting.</p>
+      </div>
+      <div class="filter-pills" id="svcFilters"></div>
+      <div class="grid grid-3" id="servicesGrid"></div>
+    </div>
+  </section>
+</div>
+<!-- ============ PORTFOLIO PAGE ============ -->
+<div class="page" id="page-portfolio">
+  <section style="padding-top:150px">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up" style="max-width:720px">
+        <div class="eyebrow" style="justify-content:center;display:flex">Our Work</div>
+        <h2 class="h2">Real projects, real results</h2>
+        <p class="lede">A selection of websites, systems and brands we've built for businesses across Kenya.</p>
+      </div>
+      <div class="filter-pills" id="pfFilters"></div>
+      <div class="grid grid-3" id="portfolioGrid"></div>
+    </div>
+  </section>
+</div>
+<!-- ============ PRICING PAGE ============ -->
+<div class="page" id="page-pricing">
+  <section style="padding-top:150px">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up" style="max-width:720px">
+        <div class="eyebrow" style="justify-content:center;display:flex">Pricing</div>
+        <h2 class="h2">Transparent packages for every stage of growth</h2>
+        <p class="lede">Simple website packages to get you online fast. Need something custom? WhatsApp us for a tailored quote.</p>
+      </div>
+
+      <div class="pricing-grid" id="pricingGrid"></div>
+
+      <div style="margin-top:80px" data-aos="fade-up">
+        <div class="section-head center" style="max-width:600px">
+          <h2 class="h2" style="font-size:28px">Compare packages</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr><th>Feature</th><th>Basic</th><th>Standard</th><th>Professional</th><th>Premium</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Pages included</td><td>3</td><td>5</td><td>8</td><td>Unlimited</td></tr>
+              <tr><td>Mobile responsive</td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>Custom design</td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>SEO setup</td><td>Basic</td><td>Standard</td><td>Advanced</td><td>Advanced+</td></tr>
+              <tr><td>WhatsApp integration</td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>E-commerce / cart</td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>Admin dashboard</td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>Free domain (1 yr)</td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-check"></i></td></tr>
+              <tr><td>Support</td><td>Email</td><td>Email + WhatsApp</td><td>Priority</td><td>Dedicated Manager</td></tr>
+              <tr><td>Delivery time</td><td>3-5 days</td><td>5-7 days</td><td>7-10 days</td><td>10-14 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top:80px;max-width:800px;margin-left:auto;margin-right:auto" data-aos="fade-up">
+        <div class="section-head center"><h2 class="h2" style="font-size:28px">Pricing FAQs</h2></div>
+        <div id="pricingFaq"></div>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- ============ ABOUT PAGE ============ -->
+<div class="page" id="page-about">
+
+  <section style="padding-top:150px">
+    <div class="container hero-grid">
+      <div data-aos="fade-up">
+        <div class="eyebrow">Our Story</div>
+        <h2 class="h2">Started in a Nairobi bedroom. Now growing businesses nationwide.</h2>
+        <p class="lede">Riortech Solutions began in 2019 when our founder, tired of watching talented Kenyan business owners get overcharged for underwhelming websites, decided to build an agency that treats every client — from a Nairobi boutique to a multi-branch retailer — like a global brand. Six years later, we've shipped over 120 websites, systems and campaigns, and we're just getting started.</p>
+        <p class="lede">Today Riortech is a full-stack digital partner: design, development, marketing, and the business software that keeps operations running. One team, one WhatsApp thread, everything handled.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="120">
+        <img class="skel-img" data-real="https://picsum.photos/id/180/900/700" style="border-radius:var(--r-xl);box-shadow:var(--shadow-lg)" alt="Riortech team working">
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-soft">
+    <div class="container grid grid-2">
+      <div class="card" data-aos="fade-up">
+        <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To equip Kenyan businesses — big or small — with the digital tools, systems and strategy they need to compete and grow, without the enterprise price tag.</p>
+      </div>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To become East Africa's most trusted digital growth partner — the first call any business makes when it's ready to go online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">What Drives Us</div>
+        <h2 class="h2">Our core values</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="value-card card" data-aos="fade-up"><div class="card-icon" style="margin:0 auto 18px"><i class="fa-solid fa-gem"></i></div><h3>Craftsmanship</h3><p>We sweat the details others skip.</p></div>
+        <div class="value-card card" data-aos="fade-up" data-aos-delay="80"><div class="card-icon" style="margin:0 auto 18px"><i class="fa-solid fa-handshake"></i></div><h3>Integrity</h3><p>Honest advice, fair pricing, always.</p></div>
+        <div class="value-card card" data-aos="fade-up" data-aos-delay="160"><div class="card-icon" style="margin:0 auto 18px"><i class="fa-solid fa-seedling"></i></div><h3>Growth-minded</h3><p>Your success is the metric that matters.</p></div>
+        <div class="value-card card" data-aos="fade-up" data-aos-delay="240"><div class="card-icon" style="margin:0 auto 18px"><i class="fa-solid fa-bolt"></i></div><h3>Speed</h3><p>We move at the pace your business needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-soft">
+    <div class="container" style="max-width:760px">
+      <div class="section-head" data-aos="fade-up">
+        <div class="eyebrow">Our Journey</div>
+        <h2 class="h2">Six years of building</h2>
+      </div>
+      <div class="timeline" data-aos="fade-up">
+        <div class="tl-item"><div class="tl-year">2019</div><h4>Riortech founded</h4><p>Started as a one-person freelance design studio in Nairobi.</p></div>
+        <div class="tl-item"><div class="tl-year">2020</div><h4>First 20 clients</h4><p>Word of mouth brought in retail and school clients across the city.</p></div>
+        <div class="tl-item"><div class="tl-year">2021</div><h4>Launched POS &amp; Inventory systems</h4><p>Expanded from websites into custom business software.</p></div>
+        <div class="tl-item"><div class="tl-year">2022</div><h4>Team of 6</h4><p>Brought on dedicated designers, developers and a marketing lead.</p></div>
+        <div class="tl-item"><div class="tl-year">2024</div><h4>100th project delivered</h4><p>Crossed 100 completed projects across 8 industries.</p></div>
+        <div class="tl-item"><div class="tl-year">2026</div><h4>AI Automation division launched</h4><p>Now helping clients automate WhatsApp, support and operations with AI.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">The People Behind Riortech</div>
+        <h2 class="h2">Meet the team</h2>
+      </div>
+      <div class="grid grid-4" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <section class="bg-dark">
+    <div class="container stats-strip">
+      <div class="stat" data-aos="fade-up"><div class="num mono" data-count="120">0</div><div class="label">Projects Delivered</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="80"><div class="num mono" data-count="8">0</div><div class="label">Industries Served</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="160"><div class="num mono" data-count="15">0</div><div class="label">Counties Reached</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="240"><div class="num mono" data-count="6">0</div><div class="label">Years in Business</div></div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container" style="text-align:center">
+      <div class="section-head center" data-aos="fade-up">
+        <div class="eyebrow" style="justify-content:center;display:flex">Why Businesses Choose Riortech</div>
+        <h2 class="h2">One team. Every tool your business needs.</h2>
+        <p class="lede">No juggling five freelancers — your website, marketing and business systems are built to work together, by people who answer the phone.</p>
+      </div>
+      <a class="btn btn-primary" href="#contact" onclick="goPage('contact')"><i class="fa-solid fa-paper-plane"></i> Start the Conversation</a>
+    </div>
+  </section>
+
+</div>
+<!-- ============ CONTACT PAGE ============ -->
+<div class="page" id="page-contact">
+  <section style="padding-top:150px">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up" style="max-width:720px">
+        <div class="eyebrow" style="justify-content:center;display:flex">Get In Touch</div>
+        <h2 class="h2">Let's talk about your business</h2>
+        <p class="lede">Fill in the form, WhatsApp us directly, or drop by our Nairobi office — whichever's easiest.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div data-aos="fade-up">
+          <div class="quick-card">
+            <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div><h4>WhatsApp</h4><p>Fastest way to reach us — usually under 10 minutes.</p><a class="card-link" href="https://wa.me/254745833432" target="_blank" rel="noopener">0745 833 432 <i class="fa-solid fa-arrow-right"></i></a></div>
+          </div>
+          <div class="quick-card">
+            <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>Email</h4><p>For quotes, proposals and detailed briefs.</p><a class="card-link" href="mailto:hello@riortech.co.ke">hello@riortech.co.ke <i class="fa-solid fa-arrow-right"></i></a></div>
+          </div>
+          <div class="quick-card">
+            <div class="card-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>Phone</h4><p>Speak to our team directly.</p><a class="card-link" href="tel:+254745833432">+254 745 833 432 <i class="fa-solid fa-arrow-right"></i></a></div>
+          </div>
+          <div class="quick-card">
+            <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>Office</h4><p>Kilimani Business Centre, Nairobi, Kenya</p></div>
+          </div>
+
+          <div style="margin-top:24px">
+            <h4 style="font-family:var(--font-d);margin-bottom:8px">Office Hours</h4>
+            <div class="hours-list">
+              <div><span>Monday – Friday</span><strong>8:00 AM – 6:00 PM</strong></div>
+              <div><span>Saturday</span><strong>9:00 AM – 3:00 PM</strong></div>
+              <div><span>Sunday</span><strong>Closed (WhatsApp only)</strong></div>
+            </div>
+          </div>
+
+          <div class="footer-social" style="margin-top:22px">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" style="color:var(--brand)"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" style="color:var(--brand)"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" style="color:var(--brand)"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter" style="color:var(--brand)"></i></a>
+          </div>
+
+          <a class="map-embed" href="https://www.google.com/maps/search/?api=1&query=Kilimani,Nairobi,Kenya" target="_blank" rel="noopener" style="margin-top:26px;display:block;position:relative;text-decoration:none">
+            <img class="skel" data-real="https://picsum.photos/id/28/900/500" alt="Map location - Kilimani, Nairobi" style="width:100%;height:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,20,45,.75),rgba(6,20,45,.15));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px">
+              <i class="fa-solid fa-location-dot" style="font-size:26px;margin-bottom:10px;color:var(--accent-2)"></i>
+              <strong style="font-family:var(--font-d);font-size:16px">Kilimani Business Centre, Nairobi</strong>
+              <span style="font-size:13px;margin-top:6px;opacity:.9">Tap to open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="120">
+          <form id="contactForm" class="card" onsubmit="return submitContactForm(event)">
+            <div style="display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap" id="formTypeTabs">
+              <button type="button" class="pill active" data-type="General Inquiry" onclick="setFormType(this)">General Inquiry</button>
+              <button type="button" class="pill" data-type="Quote Request" onclick="setFormType(this)">Quote Request</button>
+              <button type="button" class="pill" data-type="Service Inquiry" onclick="setFormType(this)">Service Inquiry</button>
+            </div>
+            <div class="form-field">
+              <label>Full Name *</label>
+              <input type="text" id="cfName" required placeholder="Your name">
+              <div class="form-err">Please enter your name.</div>
+            </div>
+            <div class="form-field">
+              <label>Email Address *</label>
+              <input type="email" id="cfEmail" required placeholder="you@business.com">
+              <div class="form-err">Please enter a valid email.</div>
+            </div>
+            <div class="form-field">
+              <label>Phone Number *</label>
+              <input type="tel" id="cfPhone" required placeholder="07XX XXX XXX">
+              <div class="form-err">Please enter your phone number.</div>
+            </div>
+            <div class="form-field">
+              <label>Service of Interest</label>
+              <select id="cfService">
+                <option>Website Design &amp; Development</option>
+                <option>Branding &amp; Logo Design</option>
+                <option>Digital Marketing &amp; SEO</option>
+                <option>POS / Inventory System</option>
+                <option>School Management System</option>
+                <option>AI Automation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Message *</label>
+              <textarea id="cfMessage" required placeholder="Tell us about your project..."></textarea>
+              <div class="form-err">Please tell us a bit about your project.</div>
+            </div>
+            <label style="display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:var(--ink-3);margin-bottom:18px">
+              <input type="checkbox" id="cfHoney" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off">
+              <span>By submitting, you agree to be contacted by Riortech Solutions about your inquiry.</span>
+            </label>
+            <button class="btn btn-primary btn-block" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top:80px;max-width:760px;margin-left:auto;margin-right:auto" data-aos="fade-up">
+        <div class="section-head center"><h2 class="h2" style="font-size:28px">Contact FAQs</h2></div>
+        <div id="contactFaq"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ BLOG (embedded inside Home nav, standalone page) ============ -->
+<div class="page" id="page-blog">
+  <section style="padding-top:150px">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up" style="max-width:720px">
+        <div class="eyebrow" style="justify-content:center;display:flex">Riortech Blog</div>
+        <h2 class="h2">Insights on growing your business online</h2>
+      </div>
+      <div style="display:flex;gap:12px;justify-content:center;margin-bottom:12px" id="blogSearchWrap">
+        <input id="blogSearch" oninput="renderBlog()" placeholder="Search articles..." style="max-width:340px;padding:12px 18px;border-radius:100px;border:1.5px solid var(--line);font-size:14px">
+      </div>
+      <div class="filter-pills" id="blogFilters" style="justify-content:center;display:flex"></div>
+      <div class="grid grid-3" id="blogGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ADMIN PAGE ============ -->
+<div class="page" id="page-admin">
+  <section style="padding-top:150px;min-height:70vh">
+    <div class="container" style="max-width:900px">
+
+      <!-- LOGIN VIEW -->
+      <div id="adminLoginView">
+        <div class="section-head center" style="max-width:420px">
+          <div class="eyebrow" style="justify-content:center;display:flex">Admin</div>
+          <h2 class="h2" style="font-size:30px">Sign in to manage your site</h2>
+          <p class="lede">Log in to edit Portfolio projects and Pricing packages. Changes save instantly and appear for every visitor.</p>
+        </div>
+        <div class="card" style="max-width:420px;margin:0 auto">
+          <div class="form-field"><label>Email</label><input type="email" id="adminEmail" placeholder="you@riortech.co.ke"></div>
+          <div class="form-field"><label>Password</label><input type="password" id="adminPassword" placeholder="••••••••"></div>
+          <p id="adminLoginError" style="color:#D64545;font-size:13px;margin-bottom:14px;display:none"></p>
+          <button class="btn btn-primary btn-block" onclick="adminLogin()"><i class="fa-solid fa-right-to-bracket"></i> Log In</button>
+          <p style="font-size:12.5px;color:var(--ink-3);margin-top:16px;text-align:center">
+            <span id="fbStatusNote">Checking connection…</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- DASHBOARD VIEW (shown once logged in) -->
+      <div id="adminDashView" style="display:none">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:36px">
+          <div>
+            <div class="eyebrow">Admin Dashboard</div>
+            <h2 class="h2" style="font-size:28px">Logged in as <span id="adminUserEmail" class="mono" style="font-size:18px;color:var(--brand)"></span></h2>
+          </div>
+          <button class="btn btn-outline" onclick="adminLogout()"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+        </div>
+
+        <div class="filter-pills">
+          <button class="pill active" data-tab="portfolio" onclick="setAdminTab(this,'portfolio')">Portfolio</button>
+          <button class="pill" data-tab="pricing" onclick="setAdminTab(this,'pricing')">Pricing Packages</button>
+        </div>
+
+        <!-- PORTFOLIO TAB -->
+        <div id="adminTab-portfolio">
+          <div class="card" style="margin-bottom:26px">
+            <h3 style="margin-bottom:16px" id="pfFormTitle">Add New Project</h3>
+            <input type="hidden" id="pfEditId">
+            <div class="grid grid-2">
+              <div class="form-field"><label>Title *</label><input id="pfTitle" placeholder="e.g. Savanna Foods E-Commerce"></div>
+              <div class="form-field"><label>Category *</label><input id="pfCat" placeholder="e.g. E-Commerce"></div>
+              <div class="form-field"><label>Industry</label><input id="pfIndustry" placeholder="e.g. Food & Beverage"></div>
+              <div class="form-field"><label>Tech / Tags (comma-separated)</label><input id="pfTech" placeholder="Website, SEO, Branding"></div>
+            </div>
+            <div class="form-field"><label>Image URL</label><input id="pfImg" placeholder="https://..."></div>
+            <div class="form-field"><label>Description</label><textarea id="pfDesc" placeholder="Short project description..."></textarea></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn btn-primary" onclick="savePortfolioItem()"><i class="fa-solid fa-floppy-disk"></i> <span id="pfSaveLabel">Add Project</span></button>
+              <button class="btn btn-outline" onclick="resetPfForm()">Clear Form</button>
+            </div>
+          </div>
+          <div id="adminPfList"></div>
+        </div>
+
+        <!-- PRICING TAB -->
+        <div id="adminTab-pricing" style="display:none">
+          <div class="card" style="margin-bottom:26px">
+            <h3 style="margin-bottom:16px" id="pkgFormTitle">Add New Package</h3>
+            <input type="hidden" id="pkgEditId">
+            <div class="grid grid-2">
+              <div class="form-field"><label>Package Name *</label><input id="pkgName" placeholder="e.g. Standard"></div>
+              <div class="form-field"><label>Price (KSh) *</label><input id="pkgPrice" type="number" placeholder="14000"></div>
+            </div>
+            <div class="form-field"><label>Short Description</label><input id="pkgDesc" placeholder="e.g. A polished site with room to grow."></div>
+            <div class="form-field"><label>Included Features (one per line)</label><textarea id="pkgIncl" placeholder="5-page custom website&#10;Free domain + hosting"></textarea></div>
+            <div class="form-field"><label>Not Included (one per line, optional)</label><textarea id="pkgExcl" placeholder="E-commerce / cart"></textarea></div>
+            <label style="display:flex;gap:8px;align-items:center;margin-bottom:16px;font-size:13.5px;font-weight:600">
+              <input type="checkbox" id="pkgPopular" style="width:16px;height:16px"> Mark as "Most Popular"
+            </label>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn btn-primary" onclick="savePackage()"><i class="fa-solid fa-floppy-disk"></i> <span id="pkgSaveLabel">Add Package</span></button>
+              <button class="btn btn-outline" onclick="resetPkgForm()">Clear Form</button>
+            </div>
+          </div>
+          <div id="adminPkgList"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="brand" onclick="goPage('home')">
+          <img src="assets/logo.webp" alt="Riortech logo" style="width:36px;height:36px">
+          <span>Riortech.<span class="tag">LET'S GROW</span></span>
+        </a>
+        <p style="margin-top:16px;font-size:14px;max-width:280px">Premium websites, branding, POS systems and digital marketing for growing Kenyan businesses.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about" onclick="goPage('about')">About Us</a></li>
+          <li><a href="#portfolio" onclick="goPage('portfolio')">Portfolio</a></li>
+          <li><a href="#pricing" onclick="goPage('pricing')">Pricing</a></li>
+          <li><a href="#blog" onclick="goPage('blog')">Blog</a></li>
+          <li><a href="#contact" onclick="goPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services" onclick="goPage('services')">Website Design</a></li>
+          <li><a href="#services" onclick="goPage('services')">Branding &amp; Logo</a></li>
+          <li><a href="#services" onclick="goPage('services')">POS &amp; Inventory</a></li>
+          <li><a href="#services" onclick="goPage('services')">Digital Marketing</a></li>
+          <li><a href="#services" onclick="goPage('services')">AI Automation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-brands fa-whatsapp"></i> 0745 833 432</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@riortech.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Kilimani, Nairobi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yearNow"></span> Riortech Solutions. All rights reserved.</span>
+      <span>Designed &amp; built with <i class="fa-solid fa-heart" style="color:#ff5c7a"></i> in Nairobi · <a href="#admin" onclick="goPage('admin')" style="color:#7C9AC4;text-decoration:underline">Admin</a></span>
+    </div>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+
+<!-- ============ FIREBASE (portfolio + pricing data, admin auth) ============ -->
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+
+<!-- Application scripts, loaded in dependency order: data before anything
+     that reads it, utils before anything that calls toast()/hydrateImages(),
+     main.js last since it bootstraps everything above on DOMContentLoaded. -->
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/render.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/firebase-admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
